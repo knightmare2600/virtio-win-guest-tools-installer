@@ -83,7 +83,7 @@
          InstallCondition="VersionNT64 AND NOT (NativeMachine = 43620)"
          DisplayName="qemu-guest-agent"/>
 <?ifdef QemuGaArm64MsiPath ?>
-      <MsiPackage SourceFile="$(var.QemuGaArm64MsiPath)"
+      <MsiPackage Id="qemu_ga_arm64.msi" SourceFile="$(var.QemuGaArm64MsiPath)"
          InstallCondition="NativeMachine = 43620"
          DisplayName="qemu-guest-agent"/>
 <?endif ?>

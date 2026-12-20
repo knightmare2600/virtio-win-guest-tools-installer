@@ -131,6 +131,7 @@ dotnet build virtio-win-drivers-installer\virtio-win-drivers-installer.wixproj -
   ```
 
   The output is `virtio-win-installers-bundler\bin\arm64\Release\virtio-win-guest-tools.exe`; it runs only on arm64 Windows.
+  This also builds the bundle's `QgaBAFunctions.dll` for ARM64, so it needs the Visual Studio ARM64 C++ tools too. The arm64 qemu-guest-agent package gets the same file replacement policy as the x64 and x86 ones.
 - `test/test.py` also checks the arm64 MSI if it is present (`../tmp/virtio-win-drivers-installer/virtio-win-gt-arm64.msi`); the x64 and x86 MSIs are still required.
 
 ## Contributions:
