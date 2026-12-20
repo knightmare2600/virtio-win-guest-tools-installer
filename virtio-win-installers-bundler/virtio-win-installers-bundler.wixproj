@@ -78,6 +78,7 @@
     <!-- Visual C++ calls its x86 configuration Win32. -->
     <QgaBAFunctionsPlatform Condition="'$(Platform)' == 'x86'">Win32</QgaBAFunctionsPlatform>
     <QgaBAFunctionsPlatform Condition="'$(Platform)' == 'x64'">x64</QgaBAFunctionsPlatform>
+    <QgaBAFunctionsPlatform Condition="'$(Platform)' == 'arm64'">ARM64</QgaBAFunctionsPlatform>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="QgaBAFunctions\QgaBAFunctions.vcxproj">
